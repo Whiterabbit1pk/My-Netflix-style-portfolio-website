@@ -1078,6 +1078,30 @@
             text-decoration: underline;
         }
 
+        /* Certificate link button inside modal sidebar */
+        .cert-verify-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--netflix-red);
+            color: #fff !important;
+            padding: 10px 16px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 13px;
+            transition: background 0.2s ease;
+        }
+
+        .cert-verify-link:hover {
+            background: var(--netflix-red-hover);
+            text-decoration: none !important;
+        }
+
+        .cert-verify-link svg {
+            width: 16px;
+            height: 16px;
+        }
+
         /* Responsive */
         @media (max-width: 1024px) {
             nav {
@@ -1149,6 +1173,7 @@
         <ul class="nav-links">
             <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -1441,6 +1466,103 @@
                 </div>
             </div>
         </div>
+
+        <!-- Certifications Row -->
+        <div class="row" id="certifications">
+            <div class="row-header">
+                <h2 class="row-title">
+                    Certifications &amp; Job Simulations
+                    <span class="explore">Explore All <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg></span>
+                </h2>
+            </div>
+            <div class="slider-container">
+                <div class="slider">
+                    <!-- British Airways -->
+                    <div class="card" onclick="openModal('cert-ba')">
+                        <img class="card-image" src="https://images.unsplash.com/photo-1540339832862-474599807836?w=500&q=80" alt="British Airways Data Science">
+                        <video class="card-video" muted loop preload="none">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-airplane-flying-in-a-red-cloudy-sky-1146-large.mp4" type="video/mp4">
+                        </video>
+                        <span class="top-badge">FORAGE</span>
+                        <span class="card-title-overlay">British Airways · Data Science</span>
+                        <div class="card-gradient"></div>
+                        <div class="card-info">
+                            <div class="card-buttons">
+                                <button class="card-btn play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+                                <button class="card-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <button class="card-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg></button>
+                                <button class="card-btn card-btn-expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg></button>
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-match">98% Match</span>
+                                <span class="card-new">NEW</span>
+                                <span class="card-duration">2026</span>
+                            </div>
+                            <div class="card-tags">
+                                <span>Data Science</span>
+                                <span>Forage</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Deloitte -->
+                    <div class="card" onclick="openModal('cert-deloitte')">
+                        <img class="card-image" src="https://images.unsplash.com/photo-1543286386-713bdd548da4?w=500&q=80" alt="Deloitte Data Analytics">
+                        <video class="card-video" muted loop preload="none">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-data-center-with-blue-lights-4716-large.mp4" type="video/mp4">
+                        </video>
+                        <span class="top-badge">FORAGE</span>
+                        <span class="card-title-overlay">Deloitte · Data Analytics</span>
+                        <div class="card-gradient"></div>
+                        <div class="card-info">
+                            <div class="card-buttons">
+                                <button class="card-btn play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+                                <button class="card-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <button class="card-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg></button>
+                                <button class="card-btn card-btn-expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg></button>
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-match">96% Match</span>
+                                <span class="card-new">NEW</span>
+                                <span class="card-duration">2026</span>
+                            </div>
+                            <div class="card-tags">
+                                <span>Data Analysis</span>
+                                <span>Forage</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- J.P. Morgan -->
+                    <div class="card" onclick="openModal('cert-jpm')">
+                        <img class="card-image" src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=500&q=80" alt="J.P. Morgan Investment Banking">
+                        <video class="card-video" muted loop preload="none">
+                            <source src="https://assets.mixkit.co/videos/preview/mixkit-close-up-of-a-person-counting-money-4682-large.mp4" type="video/mp4">
+                        </video>
+                        <span class="top-badge">FORAGE</span>
+                        <span class="card-title-overlay">J.P. Morgan · Investment Banking</span>
+                        <div class="card-gradient"></div>
+                        <div class="card-info">
+                            <div class="card-buttons">
+                                <button class="card-btn play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+                                <button class="card-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <button class="card-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg></button>
+                                <button class="card-btn card-btn-expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg></button>
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-match">95% Match</span>
+                                <span class="card-new">NEW</span>
+                                <span class="card-duration">2026</span>
+                            </div>
+                            <div class="card-tags">
+                                <span>Financial Analysis</span>
+                                <span>Forage</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- Skills Section -->
@@ -1538,7 +1660,6 @@
     </section>
 
     <!-- Education Section -->
-   <!-- Education Section -->
     <section class="education-section" id="education">
         <h2 class="row-title">Education</h2>
         <div class="education-cards">
@@ -1588,6 +1709,12 @@
                         </svg>
                         LinkedIn Profile
                     </a>
+                    <a href="https://github.com/Whiterabbit1pk" target="_blank" class="contact-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub Profile
+                    </a>
                     <span class="contact-link" style="cursor: default;">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -1633,7 +1760,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
                 </a>
-                <a href="https://github.com/" target="_blank">
+                <a href="https://github.com/Whiterabbit1pk" target="_blank">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                     </svg>
@@ -1642,10 +1769,12 @@
             <div class="footer-links">
                 <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
                 <a href="#skills">Skills</a>
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
-                <a href="https://www.linkedin.com/in/prasanna-krishna-Raja/">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/prasanna-krishna-Raja/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Whiterabbit1pk" target="_blank">GitHub</a>
                 <a href="mailto:prasannanr2000@gmail.com">Email</a>
                 <a href="#">Download CV</a>
             </div>
@@ -1750,6 +1879,30 @@
                 meta: '<span class="card-match">94% Match</span><span>Research Project</span>',
                 description: 'Conducted undergraduate research on magnetic refrigeration technology, studying magnetocaloric effects and developing energy-efficient cooling mechanisms using magnetic materials.',
                 sidebar: '<h4>Institution</h4><p>SRM Institute of Science and Technology</p><h4>Field</h4><p>Physics - Thermodynamics</p><h4>Focus</h4><p>Magnetocaloric Effects</p><h4>Application</h4><p>Sustainable Cooling Technology</p>'
+            },
+            'cert-ba': {
+                image: 'https://images.unsplash.com/photo-1540339832862-474599807836?w=1200&q=80',
+                video: 'https://assets.mixkit.co/videos/preview/mixkit-airplane-flying-in-a-red-cloudy-sky-1146-large.mp4',
+                title: 'British Airways · Data Science Job Simulation',
+                meta: '<span class="card-match">98% Match</span><span>July 2026</span><span class="card-rating">Forage</span>',
+                description: 'Completed British Airways\' Data Science Job Simulation on Forage. Modeled lounge eligibility at Heathrow Terminal 3 and built models to predict customer buying behaviour, applying real-world data science techniques to airline business problems.',
+                sidebar: '<h4>Issued By</h4><p>British Airways via Forage</p><h4>Completed</h4><p>July 17th, 2026</p><h4>Practical Tasks</h4><p>Modeling lounge eligibility at Heathrow Terminal 3 · Predicting customer buying behaviour</p><h4>Verification Code</h4><p>6a5a942dd6ac6ea542bca1fb</p><h4>Certificate</h4><p><a class="cert-verify-link" href="certificates/british-airways-data-science.pdf" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 004.561 21h14.878a2 2 0 001.94-1.515L22 17"/></svg>View Certificate</a></p>'
+            },
+            'cert-deloitte': {
+                image: 'https://images.unsplash.com/photo-1543286386-713bdd548da4?w=1200&q=80',
+                video: 'https://assets.mixkit.co/videos/preview/mixkit-data-center-with-blue-lights-4716-large.mp4',
+                title: 'Deloitte · Data Analytics Job Simulation',
+                meta: '<span class="card-match">96% Match</span><span>July 2026</span><span class="card-rating">Forage</span>',
+                description: 'Completed Deloitte Australia\'s Data Analytics Job Simulation on Forage, performing hands-on data analysis and applying forensic technology techniques to investigate and interpret real business datasets.',
+                sidebar: '<h4>Issued By</h4><p>Deloitte via Forage</p><h4>Completed</h4><p>July 18th, 2026</p><h4>Practical Tasks</h4><p>Data analysis · Forensic technology</p><h4>Verification Code</h4><p>oWivFnGEXif6btAoX</p><h4>Certificate</h4><p><a class="cert-verify-link" href="certificates/deloitte-data-analytics.pdf" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 004.561 21h14.878a2 2 0 001.94-1.515L22 17"/></svg>View Certificate</a></p>'
+            },
+            'cert-jpm': {
+                image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+                video: 'https://assets.mixkit.co/videos/preview/mixkit-close-up-of-a-person-counting-money-4682-large.mp4',
+                title: 'J.P. Morgan · Investment Banking Job Simulation',
+                meta: '<span class="card-match">95% Match</span><span>July 2026</span><span class="card-rating">Forage</span>',
+                description: 'Completed J.P. Morgan\'s Investment Banking Job Simulation on Forage. Identified M&A targets, worked through the target information and auction process, ran the financial analysis, and delivered a final investment recommendation.',
+                sidebar: '<h4>Issued By</h4><p>J.P. Morgan via Forage</p><h4>Completed</h4><p>July 19th, 2026</p><h4>Practical Tasks</h4><p>Find M&A targets · Target information & auction process · Financial analysis · Investment recommendation</p><h4>Verification Code</h4><p>h3Z94rZAmtWKwHByw</p><h4>Certificate</h4><p><a class="cert-verify-link" href="certificates/jpmorgan-investment-banking.pdf" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 004.561 21h14.878a2 2 0 001.94-1.515L22 17"/></svg>View Certificate</a></p>'
             }
         };
 
